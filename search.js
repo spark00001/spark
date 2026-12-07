@@ -37,6 +37,9 @@ document.getElementById('searchInput').addEventListener('input', function() {
 
 
 /* url -->*/
+function jailer2(){
+location.assign("/spark/jailer2.html");
+}
 function ikktuhovenmutiyare(){
 location.assign("/spark/ikktuhovenmutiyare.html");
 }
